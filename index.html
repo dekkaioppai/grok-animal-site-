@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>わくわくどうぶつ図鑑 | Fun Animal Encyclopedia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      🐾 わくわくどうぶつ図鑑
+      <span>Fun Animal Encyclopedia</span>
+    </div>
+    <p class="subtitle">楽しく学ぼう！世界のどうぶつたち</p>
+  </header>
+
+  <div class="controls">
+    <div class="search-box">
+      <span class="search-icon">🔍</span>
+      <input type="text" id="searchInput" placeholder="日本語名・英語名・説明で検索..." autocomplete="off">
+    </div>
+    <div class="categories" id="categoryButtons">
+      <!-- JSで生成 -->
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="stats" id="stats">
+      表示中: <strong id="count">0</strong> 種類
+    </div>
+    <div class="animal-grid" id="animalGrid">
+      <!-- JSで生成 -->
+    </div>
+    <div class="empty-state" id="emptyState" style="display:none;">
+      <div class="emoji">😿</div>
+      <p>該当するどうぶつが見つかりませんでした<br>検索ワードやカテゴリーを変えてみてね！</p>
+    </div>
+  </div>
+
+  <footer>
+    © 2026 わくわくどうぶつ図鑑 — 楽しく学んで、地球の生き物を大切にしよう 🌍
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modal">
+      <div class="modal-header">
+        <button class="modal-close" id="modalClose" aria-label="閉じる">×</button>
+        <span class="modal-emoji" id="modalEmoji"></span>
+        <div class="modal-name-jp" id="modalNameJp"></div>
+        <div class="modal-name-en" id="modalNameEn"></div>
+      </div>
+      <div class="modal-body">
+        <div class="modal-category" id="modalCategory"></div>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="info-grid" id="modalInfo"></div>
+        <div class="fun-fact" id="modalFact"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
